@@ -1,0 +1,11 @@
+.custom-heading {
+  font-size: 24px;
+  color: blue;
+  font-style: italic;
+  background-color: yellow;
+}
+
+h3.background {
+  background-color: gray;
+  padding: 10px;
+}
